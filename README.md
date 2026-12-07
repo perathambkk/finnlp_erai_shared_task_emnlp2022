@@ -14,7 +14,7 @@ Presentations: https://docs.google.com/presentation/d/1-rutQf-bHpDtI_c6Y78_FFWPc
 
 PS. Our base submission, when using just the bayesian lexicon from the best submission, can score very similar (a little bit ~0.5% lower MPP) compared to the best submission. POS feature and tone features add only a little bit of performance. (I haven't reproduced the numbers to be aligned with the official shared task results so this is probably still roughly speaking with some comparable evidences.)
 
-Turned the chart upside down can get our submissions on ML task 2 to be the 1st placed and beating the stylistic baseline also (-bayesdcm2 performs so well), but we retracted. Warren Buffett’s famous quote on flipping charts upside down is: "I realized that technical analysis didn't work when I turned the chart upside down and didn't get a different answer."
+Turned the chart upside down can get our submissions on ML task 2 to be the 1st placed and beating the stylistic baseline also (-bayesdcm2 performs so well, but might be controversial as being wrong), but we retracted. Warren Buffett’s famous quote on flipping charts upside down is: "I realized that technical analysis didn't work when I turned the chart upside down and didn't get a different answer."
 
 ## Training and Testing
 See each jupyter notebook for each score creation (counting words) and [score_aggregator.ipynb](score_aggregator.ipynb), [score_aggregator_s1.ipynb](score_aggregator_s1.ipynb), [score_aggregator_s2.ipynb](score_aggregator_s2.ipynb). The data files are also provided as .neg, .pos, .bow, .key, and .json files as used in the jupyter notebooks. 
